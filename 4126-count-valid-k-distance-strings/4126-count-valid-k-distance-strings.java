@@ -30,24 +30,3 @@ class Solution {
         return (int)res;
     }
 }
-/*
-
-    lhadnsedfjahsdkjfn
-    |     |
-
-    n = 3
-    0 1 2
-    | 25 
-    26
-
-
-    n = 3, k = 2
-
-    0 1 2 (n - k = 1)
-    26      25      25          
-    a-z     b-z     a,c-z       
-
-
-
-
- */
