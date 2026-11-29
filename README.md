@@ -21,6 +21,7 @@ The code in this repository was uploaded using [LeetHub v2](https://chromewebsto
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/pawan1mehta/DSA-Solutions/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3903-smallest-stable-index-i](https://github.com/pawan1mehta/DSA-Solutions/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/pawan1mehta/DSA-Solutions/tree/master/3904-smallest-stable-index-ii) |
+| [3946-maximum-number-of-items-from-sale-i](https://github.com/pawan1mehta/DSA-Solutions/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -51,6 +52,7 @@ The code in this repository was uploaded using [LeetHub v2](https://chromewebsto
 | [2054-two-best-non-overlapping-events](https://github.com/pawan1mehta/DSA-Solutions/tree/master/2054-two-best-non-overlapping-events) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/pawan1mehta/DSA-Solutions/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/pawan1mehta/DSA-Solutions/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
+| [3946-maximum-number-of-items-from-sale-i](https://github.com/pawan1mehta/DSA-Solutions/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Math
 |  |
 | ------- |
@@ -120,6 +122,7 @@ The code in this repository was uploaded using [LeetHub v2](https://chromewebsto
 | [1353-maximum-number-of-events-that-can-be-attended](https://github.com/pawan1mehta/DSA-Solutions/tree/master/1353-maximum-number-of-events-that-can-be-attended) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/pawan1mehta/DSA-Solutions/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/pawan1mehta/DSA-Solutions/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
+| [3946-maximum-number-of-items-from-sale-i](https://github.com/pawan1mehta/DSA-Solutions/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Matrix
 |  |
 | ------- |
