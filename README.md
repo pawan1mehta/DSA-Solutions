@@ -6,6 +6,7 @@ The code in this repository was uploaded using [LeetHub v2](https://chromewebsto
 |  |
 | ------- |
 | [0835-image-overlap](https://github.com/pawan1mehta/DSA-Solutions/tree/master/0835-image-overlap) |
+| [1202-smallest-string-with-swaps](https://github.com/pawan1mehta/DSA-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/pawan1mehta/DSA-Solutions/tree/master/1235-maximum-profit-in-job-scheduling) |
 | [1352-product-of-the-last-k-numbers](https://github.com/pawan1mehta/DSA-Solutions/tree/master/1352-product-of-the-last-k-numbers) |
 | [1353-maximum-number-of-events-that-can-be-attended](https://github.com/pawan1mehta/DSA-Solutions/tree/master/1353-maximum-number-of-events-that-can-be-attended) |
@@ -38,6 +39,7 @@ The code in this repository was uploaded using [LeetHub v2](https://chromewebsto
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/pawan1mehta/DSA-Solutions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [0940-distinct-subsequences-ii](https://github.com/pawan1mehta/DSA-Solutions/tree/master/0940-distinct-subsequences-ii) |
 | [1021-remove-outermost-parentheses](https://github.com/pawan1mehta/DSA-Solutions/tree/master/1021-remove-outermost-parentheses) |
+| [1202-smallest-string-with-swaps](https://github.com/pawan1mehta/DSA-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/pawan1mehta/DSA-Solutions/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/pawan1mehta/DSA-Solutions/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/pawan1mehta/DSA-Solutions/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
@@ -70,6 +72,7 @@ The code in this repository was uploaded using [LeetHub v2](https://chromewebsto
 ## Depth-First Search
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/pawan1mehta/DSA-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/pawan1mehta/DSA-Solutions/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/pawan1mehta/DSA-Solutions/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Binary Tree
@@ -79,6 +82,7 @@ The code in this repository was uploaded using [LeetHub v2](https://chromewebsto
 ## Hash Table
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/pawan1mehta/DSA-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/pawan1mehta/DSA-Solutions/tree/master/1357-apply-discount-every-n-orders) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/pawan1mehta/DSA-Solutions/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/pawan1mehta/DSA-Solutions/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
@@ -106,6 +110,7 @@ The code in this repository was uploaded using [LeetHub v2](https://chromewebsto
 ## Sorting
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/pawan1mehta/DSA-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/pawan1mehta/DSA-Solutions/tree/master/1235-maximum-profit-in-job-scheduling) |
 | [1353-maximum-number-of-events-that-can-be-attended](https://github.com/pawan1mehta/DSA-Solutions/tree/master/1353-maximum-number-of-events-that-can-be-attended) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/pawan1mehta/DSA-Solutions/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
@@ -159,10 +164,12 @@ The code in this repository was uploaded using [LeetHub v2](https://chromewebsto
 ## Breadth-First Search
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/pawan1mehta/DSA-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/pawan1mehta/DSA-Solutions/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Union-Find
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/pawan1mehta/DSA-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/pawan1mehta/DSA-Solutions/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Design
 |  |
