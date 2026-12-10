@@ -5,6 +5,7 @@ The code in this repository was uploaded using [LeetHub v2](https://chromewebsto
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/pawan1mehta/DSA-Solutions/tree/master/0001-two-sum) |
 | [0835-image-overlap](https://github.com/pawan1mehta/DSA-Solutions/tree/master/0835-image-overlap) |
 | [1202-smallest-string-with-swaps](https://github.com/pawan1mehta/DSA-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/pawan1mehta/DSA-Solutions/tree/master/1235-maximum-profit-in-job-scheduling) |
@@ -88,6 +89,7 @@ The code in this repository was uploaded using [LeetHub v2](https://chromewebsto
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/pawan1mehta/DSA-Solutions/tree/master/0001-two-sum) |
 | [1202-smallest-string-with-swaps](https://github.com/pawan1mehta/DSA-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/pawan1mehta/DSA-Solutions/tree/master/1357-apply-discount-every-n-orders) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/pawan1mehta/DSA-Solutions/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
